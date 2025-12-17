@@ -1,3 +1,6 @@
+
+console.log("welcome !")
+
 async function menu() {
   console.log(`
 1. GetPeopleList
@@ -7,7 +10,8 @@ async function menu() {
 5. Find Dangerous People
 0. Exit
 `);
-  const choice = await ask("Choose option: ");
+
+  const choise = await ask("Choose option: ");
   switch (choise) {
     case "1":
       await getPeople();
@@ -31,5 +35,5 @@ async function menu() {
     default:
       console.log("not category here");
   }
-  menu();
 }
+menu()

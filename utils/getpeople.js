@@ -4,7 +4,7 @@ function saveRawArray(data) {
   console.log(data);
 }
 
-async function getPeople() {
+export async function getPeople() {
   try {
     const res = await fetch(url);
     if (!res.ok) throw new Error(res.status);
