@@ -1,12 +1,18 @@
-// import fs from "./node.fs/promises/"
+const url = "https://spies-test-server.vercel.app/people";
 
-
-const response = await fetch("https://spies-test-server.vercel.app/people")
-async function getpeople() {
-    const data = await response.text()
-    const people=data
-console.log(people)
-
-
+function saveRawArray(data) {
+  console.log(data);
 }
-getpeople()
+
+async function getPeople() {
+  try {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(res.status);
+    const data = await res.text();
+    saveRawArray(data);
+  } catch (err) {
+    console.error("Error:", err);
+  }
+}
+
+getPeople();
