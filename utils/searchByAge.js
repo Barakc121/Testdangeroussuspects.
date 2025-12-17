@@ -2,7 +2,7 @@ import input from "analiza-sync";
 import fs from "node:fs/promises";
 const url = "https://spies-test-server.vercel.app/people";
 
-export async function searchByName(path) {
+export async function searchByAge(path) {
   const people = await fs.readFile(path, "utf-8");
   JSON.parse(people);
   let age =input("give a age for search")
@@ -14,5 +14,4 @@ export async function searchByName(path) {
   }
   console.log("the age  not found");
 }
-searchByName("./Transcriptions.json");
 

@@ -1,4 +1,3 @@
-import fs from "nohttps://spies-test-server.vercel.app/peoplede:fs/promises";
 // const url = "";
 // async function getPeople() {
 //   try {

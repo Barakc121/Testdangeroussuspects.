@@ -10,6 +10,7 @@ export async function getPeople() {
     if (!res.ok) throw new Error(res.status);
     const data = await res.text();
     saveRawArray(data);
+    return data
   } catch (err) {
     console.error("Error:", err);
   }

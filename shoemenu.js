@@ -1,9 +1,9 @@
 import input from "analiza-sync"
-// import findDangerousPeople from "utils/findDangerousPeople.js"
-// import getPeople from "utils/getPeople.js"
-// import  getTranscriptions  from "/utils/getTranscriptions"
-// import searchByAge from "utils/searchByAge"
-// import tempCodeRunnerFile from "utils/tempCodeRunnerFile.js"
+// import findDangerousPeople from "./utils/findDangerousPeople.js"
+import {getPeople} from "./utils/getpeople.js"
+import { searchByName } from "./utils/searcbyname.js"
+import  {getTranscriptions}  from "./utils/getTranscriptions.js"
+import {searchByAge} from "./utils/searchByAge.js"
 
 
 
@@ -17,7 +17,7 @@ async function menu() {
 2. Get Call Records / Transcriptions
 3. Search People by Name
 4. Search People by Age
-5. Find Dangerous People
+5. Find Dangerous People1
 0. Exit
 Choose option: `);
   switch (choise) {
