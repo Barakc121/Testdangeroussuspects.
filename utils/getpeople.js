@@ -1,6 +1,6 @@
 const url = "https://spies-test-server.vercel.app/people";
 
-function saveRawArray(data) {
+export function saveRawArray(data) {
   console.log(data);
 }
 
@@ -15,4 +15,4 @@ export async function getPeople() {
   }
 }
 
-getPeople();
+// getPeople();

@@ -1,17 +1,25 @@
+import input from "analiza-sync"
+// import findDangerousPeople from "utils/findDangerousPeople.js"
+// import getPeople from "utils/getPeople.js"
+// import  getTranscriptions  from "/utils/getTranscriptions"
+// import searchByAge from "utils/searchByAge"
+// import tempCodeRunnerFile from "utils/tempCodeRunnerFile.js"
+
+
 
 console.log("welcome !")
 
 async function menu() {
-  console.log(`
+
+
+  let choise = input(`
 1. GetPeopleList
 2. Get Call Records / Transcriptions
 3. Search People by Name
 4. Search People by Age
 5. Find Dangerous People
 0. Exit
-`);
-
-  const choise = await ask("Choose option: ");
+Choose option: `);
   switch (choise) {
     case "1":
       await getPeople();
